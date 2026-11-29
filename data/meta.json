@@ -1,14 +1,12 @@
 {
- "collected_at": "2026-11-28T19:40:13.163875+00:00",
- "programs_total": 345,
- "programs_with_bounty": 339,
+ "collected_at": "2026-11-29T06:12:28.089135+00:00",
+ "programs_total": 49,
+ "programs_with_bounty": 48,
  "new_targets": 0,
  "platforms": [
-  "Bugcrowd",
   "YesWeHack"
  ],
  "platform_counts": {
-  "Bugcrowd": 296,
   "YesWeHack": 49
  }
 }

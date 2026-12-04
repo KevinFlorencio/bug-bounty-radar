@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "id": "hackerone:klarna_vdp",
+  "platform": "HackerOne",
+  "name": "Klarna VDP",
+  "url": "https://hackerone.com/klarna_vdp",
+  "tags": [
+   "mobile",
+   "web",
+   "api",
+   "blockchain",
+   "infrastructure",
+   "ai/ml"
+  ],
+  "bounty_max": null,
+  "first_seen": "2026-12-04T07:35:55.850927+00:00"
+ },
+ {
+  "id": "hackerone:klarna",
+  "platform": "HackerOne",
+  "name": "Klarna",
+  "url": "https://hackerone.com/klarna",
+  "tags": [
+   "mobile",
+   "web",
+   "api",
+   "blockchain",
+   "infrastructure",
+   "ai/ml"
+  ],
+  "bounty_max": 150,
+  "first_seen": "2026-12-04T07:35:55.850927+00:00"
+ }
+]

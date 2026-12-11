@@ -95,6 +95,11 @@
    "name": "Slack",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
+  "hackerone:zebra_vdp": {
+   "platform": "HackerOne",
+   "name": "Zebra VDP",
+   "first_seen": "2026-12-01T01:22:20.204465+00:00"
+  },
   "hackerone:deutschetelekom": {
    "platform": "HackerOne",
    "name": "Deutsche Telekom",
@@ -175,11 +180,6 @@
    "name": "Riot Games",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
-  "hackerone:zebra_vdp": {
-   "platform": "HackerOne",
-   "name": "Zebra VDP",
-   "first_seen": "2026-12-01T01:22:20.204465+00:00"
-  },
   "hackerone:chess_com": {
    "platform": "HackerOne",
    "name": "Chess.com",
@@ -188,6 +188,11 @@
   "hackerone:matomo": {
    "platform": "HackerOne",
    "name": "Matomo",
+   "first_seen": "2026-12-01T01:22:20.204465+00:00"
+  },
+  "hackerone:fanduel": {
+   "platform": "HackerOne",
+   "name": "FanDuel",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
   "hackerone:launchkey": {
@@ -238,11 +243,6 @@
   "hackerone:fifth_third_bank_vdp": {
    "platform": "HackerOne",
    "name": "Fifth Third Bank VDP",
-   "first_seen": "2026-12-01T01:22:20.204465+00:00"
-  },
-  "hackerone:fanduel": {
-   "platform": "HackerOne",
-   "name": "FanDuel",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
   "hackerone:stripe": {
@@ -690,11 +690,6 @@
    "name": "Eternal",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
-  "hackerone:moonpay": {
-   "platform": "HackerOne",
-   "name": "MoonPay ",
-   "first_seen": "2026-12-01T01:22:20.204465+00:00"
-  },
   "hackerone:netflix": {
    "platform": "HackerOne",
    "name": "Netflix",
@@ -998,6 +993,11 @@
   "hackerone:whatnot": {
    "platform": "HackerOne",
    "name": "Whatnot",
+   "first_seen": "2026-12-01T01:22:20.204465+00:00"
+  },
+  "hackerone:moonpay": {
+   "platform": "HackerOne",
+   "name": "MoonPay ",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
   "hackerone:3cx": {
@@ -1328,11 +1328,6 @@
   "hackerone:aws_vdp": {
    "platform": "HackerOne",
    "name": "AWS VDP",
-   "first_seen": "2026-12-01T01:22:20.204465+00:00"
-  },
-  "hackerone:itau_unibanco": {
-   "platform": "HackerOne",
-   "name": "Ita\u00fa Unibanco",
    "first_seen": "2026-12-01T01:22:20.204465+00:00"
   },
   "hackerone:taxwell-vdp": {
@@ -1785,11 +1780,6 @@
    "name": "Sky UK/ROI Vulnerability Disclosure Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:saasjet": {
-   "platform": "Bugcrowd",
-   "name": "SaaSJet",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:epicsumup": {
    "platform": "Bugcrowd",
    "name": "APTIS",
@@ -1800,24 +1790,9 @@
    "name": "Broken Build Bug Bounty",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:bytera-market": {
-   "platform": "Bugcrowd",
-   "name": "Bytera Marketplace Managed Bug Bounty Engagement",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:binance": {
-   "platform": "Bugcrowd",
-   "name": "Binance",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:mallofemirates": {
    "platform": "Bugcrowd",
    "name": "Majid Al Futtaim Properties",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:bullish-exchange": {
-   "platform": "Bugcrowd",
-   "name": "Bullish Exchange",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:craftcoders": {
@@ -1830,34 +1805,14 @@
    "name": "BitGo Managed Public Bug Bounty Engagement ",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:atlassianapps": {
-   "platform": "Bugcrowd",
-   "name": "Atlassian-Built Apps",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:recorded-future-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "Recorded Future Public Managed Bug Bounty Engagement",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:simplisafe": {
    "platform": "Bugcrowd",
    "name": "SimpliSafe Managed Bug Bounty Engagement",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:hypixel-studios-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "Hypixel Studios Managed Bug Bounty Engagement",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:mobilitystream": {
    "platform": "Bugcrowd",
    "name": "MobilityStream Bug Bounty",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:opera": {
-   "platform": "Bugcrowd",
-   "name": "Opera Public Bug Bounty",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:hutgroup-public": {
@@ -1870,29 +1825,9 @@
    "name": "CoinDesk Data - Data API ",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:originenergy-og1": {
-   "platform": "Bugcrowd",
-   "name": "Origin Energy",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:freedomofpress": {
    "platform": "Bugcrowd",
    "name": "SecureDrop",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:openai": {
-   "platform": "Bugcrowd",
-   "name": "OpenAI",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:aiven-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "Aiven Managed Bug Bounty",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:opensea": {
-   "platform": "Bugcrowd",
-   "name": "OpenSea Managed Bug Bounty Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:quizlet": {
@@ -1900,14 +1835,74 @@
    "name": "Quizlet",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:volkswagen-og": {
+  "bugcrowd:saasjet": {
    "platform": "Bugcrowd",
-   "name": "Volkswagen ",
+   "name": "SaaSJet",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:originenergy-og1": {
+   "platform": "Bugcrowd",
+   "name": "Origin Energy",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:opera": {
+   "platform": "Bugcrowd",
+   "name": "Opera Public Bug Bounty",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:opensea": {
+   "platform": "Bugcrowd",
+   "name": "OpenSea Managed Bug Bounty Program",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:hypixel-studios-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "Hypixel Studios Managed Bug Bounty Engagement",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:fireblocks-mbb-og2": {
    "platform": "Bugcrowd",
    "name": "Fireblocks MPC Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:binance": {
+   "platform": "Bugcrowd",
+   "name": "Binance",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:volkswagen-og": {
+   "platform": "Bugcrowd",
+   "name": "Volkswagen ",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:bytera-market": {
+   "platform": "Bugcrowd",
+   "name": "Bytera Marketplace Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:recorded-future-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "Recorded Future Public Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:bullish-exchange": {
+   "platform": "Bugcrowd",
+   "name": "Bullish Exchange",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:aiven-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "Aiven Managed Bug Bounty",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:atlassianapps": {
+   "platform": "Bugcrowd",
+   "name": "Atlassian-Built Apps",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:openai": {
+   "platform": "Bugcrowd",
+   "name": "OpenAI",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:blockopensource": {
@@ -1990,39 +1985,9 @@
    "name": "codecentric AG - Marketplace Bug Bounty Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:bitdefender": {
-   "platform": "Bugcrowd",
-   "name": "Bitdefender",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:asana": {
-   "platform": "Bugcrowd",
-   "name": "Asana",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:volkswagen-vwfs-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "New Blue Website (NBW) - VWFS Bug Bounty Program",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:classdojo": {
-   "platform": "Bugcrowd",
-   "name": "ClassDojo",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:glassdoor-ogbb": {
-   "platform": "Bugcrowd",
-   "name": "Glassdoor Managed Bug Bounty Engagement",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:neohrms": {
    "platform": "Bugcrowd",
    "name": "NEOGOV Public Assets",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:prosus-og": {
-   "platform": "Bugcrowd",
-   "name": "Prosus",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:automationconsultants": {
@@ -2030,19 +1995,14 @@
    "name": "AppFox",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:indeed": {
-   "platform": "Bugcrowd",
-   "name": "Indeed",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:rea-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "REA Group | realestate.com.au, realcommercial.com.au, property.com.au",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:vr-group-mbb-og1": {
    "platform": "Bugcrowd",
    "name": "VR Public Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:pexels": {
+   "platform": "Bugcrowd",
+   "name": "Pexels",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:kantega": {
@@ -2050,9 +2010,44 @@
    "name": "Kantega SSO",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
+  "bugcrowd:indeed": {
+   "platform": "Bugcrowd",
+   "name": "Indeed",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:classdojo": {
+   "platform": "Bugcrowd",
+   "name": "ClassDojo",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:prosus-og": {
+   "platform": "Bugcrowd",
+   "name": "Prosus",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:asana": {
+   "platform": "Bugcrowd",
+   "name": "Asana",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
   "bugcrowd:flourish": {
    "platform": "Bugcrowd",
    "name": "Flourish",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:volkswagen-vwfs-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "New Blue Website (NBW) - VWFS Bug Bounty Program",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:bitdefender": {
+   "platform": "Bugcrowd",
+   "name": "Bitdefender",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:glassdoor-ogbb": {
+   "platform": "Bugcrowd",
+   "name": "Glassdoor Managed Bug Bounty Engagement",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:upwork": {
@@ -2060,9 +2055,9 @@
    "name": "Upwork",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:pexels": {
+  "bugcrowd:rea-mbb-og": {
    "platform": "Bugcrowd",
-   "name": "Pexels",
+   "name": "REA Group | realestate.com.au, realcommercial.com.au, property.com.au",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:odesk": {
@@ -2093,11 +2088,6 @@
   "bugcrowd:agiledoyens-market": {
    "platform": "Bugcrowd",
    "name": "agile doyens",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:barracuda": {
-   "platform": "Bugcrowd",
-   "name": "Appliances - Barracuda Networks, Inc.",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:directly": {
@@ -2150,19 +2140,9 @@
    "name": "Blofin Crypto Managed Bug Bounty Engagement",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:imperva-mbb": {
-   "platform": "Bugcrowd",
-   "name": "Thales Cyber Security Products Bug Bounty",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:boja": {
    "platform": "Bugcrowd",
    "name": "BOJA Consulting Bug Bounty",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:izymes": {
-   "platform": "Bugcrowd",
-   "name": "Izymes",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:ost-consulting-market": {
@@ -2180,11 +2160,6 @@
    "name": "Caelor Group",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:lululemon": {
-   "platform": "Bugcrowd",
-   "name": "lululemon",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:usaa": {
    "platform": "Bugcrowd",
    "name": "USAA",
@@ -2195,11 +2170,6 @@
    "name": "Plusgrade Loyalty Public Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:irobot": {
-   "platform": "Bugcrowd",
-   "name": "iRobot",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:stonikbyte": {
    "platform": "Bugcrowd",
    "name": "StonikByte",
@@ -2208,11 +2178,6 @@
   "bugcrowd:opsgenie": {
    "platform": "Bugcrowd",
    "name": "Opsgenie",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:amoeboids": {
-   "platform": "Bugcrowd",
-   "name": "Amoeboids",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:magic-apps": {
@@ -2230,21 +2195,6 @@
    "name": "AI | Apps+ Marketplace Bug Bounty Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:etsy": {
-   "platform": "Bugcrowd",
-   "name": "Etsy",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:moneytreekkog": {
-   "platform": "Bugcrowd",
-   "name": "Moneytree KK",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:trello": {
-   "platform": "Bugcrowd",
-   "name": "Trello",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:plugin-people": {
    "platform": "Bugcrowd",
    "name": "The Plugin People",
@@ -2253,6 +2203,76 @@
   "bugcrowd:felix-health-mbb-og": {
    "platform": "Bugcrowd",
    "name": "Felix Health Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:soldevelo": {
+   "platform": "Bugcrowd",
+   "name": "SolDevelo",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:statuspage": {
+   "platform": "Bugcrowd",
+   "name": "Statuspage",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:thefork-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "TheFork Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:irobot": {
+   "platform": "Bugcrowd",
+   "name": "iRobot",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:barracuda": {
+   "platform": "Bugcrowd",
+   "name": "Appliances - Barracuda Networks, Inc.",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:izymes": {
+   "platform": "Bugcrowd",
+   "name": "Izymes",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:amoeboids": {
+   "platform": "Bugcrowd",
+   "name": "Amoeboids",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:auth0-okta": {
+   "platform": "Bugcrowd",
+   "name": "Auth0 by Okta",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:imperva-mbb": {
+   "platform": "Bugcrowd",
+   "name": "Thales Cyber Security Products Bug Bounty",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:bloompeak": {
+   "platform": "Bugcrowd",
+   "name": "Bloompeak's Bug Bounty",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:etsy": {
+   "platform": "Bugcrowd",
+   "name": "Etsy",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:lululemon": {
+   "platform": "Bugcrowd",
+   "name": "lululemon",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:trello": {
+   "platform": "Bugcrowd",
+   "name": "Trello",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:moneytreekkog": {
+   "platform": "Bugcrowd",
+   "name": "Moneytree KK",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:spacex": {
@@ -2268,31 +2288,6 @@
   "bugcrowd:unity": {
    "platform": "Bugcrowd",
    "name": "Unity Technologies",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:thefork-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "TheFork Managed Bug Bounty Engagement",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:soldevelo": {
-   "platform": "Bugcrowd",
-   "name": "SolDevelo",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:statuspage": {
-   "platform": "Bugcrowd",
-   "name": "Statuspage",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:auth0-okta": {
-   "platform": "Bugcrowd",
-   "name": "Auth0 by Okta",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:bloompeak": {
-   "platform": "Bugcrowd",
-   "name": "Bloompeak's Bug Bounty",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:shipwire": {
@@ -2328,11 +2323,6 @@
   "bugcrowd:celix-solutions-market": {
    "platform": "Bugcrowd",
    "name": "celix Solutions GmbH Marketplace Bug Bounty Program",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:we-weave": {
-   "platform": "Bugcrowd",
-   "name": "weweave GmbH Marketplace Bug Bounty",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:xfinity-home": {
@@ -2380,16 +2370,6 @@
    "name": "Avisi Marketplace Bug Bounty Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:jora": {
-   "platform": "Bugcrowd",
-   "name": "Jora",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:kucoin": {
-   "platform": "Bugcrowd",
-   "name": "KuCoin Managed Bug Bounty Program",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:fivetran-mbb-og": {
    "platform": "Bugcrowd",
    "name": "Fivetran",
@@ -2398,11 +2378,6 @@
   "bugcrowd:digitalrose": {
    "platform": "Bugcrowd",
    "name": "Digital Rose's Marketplace Bug Bounty",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:octopus-og": {
-   "platform": "Bugcrowd",
-   "name": "Octopus",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:metainfkft": {
@@ -2415,19 +2390,9 @@
    "name": "Cvent Bug Bounty ",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:elements": {
-   "platform": "Bugcrowd",
-   "name": "Elements",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:lastpass": {
    "platform": "Bugcrowd",
    "name": "LastPass",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:bullish": {
-   "platform": "Bugcrowd",
-   "name": "Bullish.com",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:vicosoft": {
@@ -2455,11 +2420,6 @@
    "name": "QuintoAndar Managed Bug Bounty Engagement",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:t-mobile": {
-   "platform": "Bugcrowd",
-   "name": "T-Mobile",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:maffashion": {
    "platform": "Bugcrowd",
    "name": "Majid Al Futtaim Lifestyle",
@@ -2473,16 +2433,6 @@
   "bugcrowd:unisys-mbb-og": {
    "platform": "Bugcrowd",
    "name": "Unisys Managed Bug Bounty Engagement",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:atlassian": {
-   "platform": "Bugcrowd",
-   "name": "Atlassian",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:pinterest": {
-   "platform": "Bugcrowd",
-   "name": "Pinterest",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:monash-mbb": {
@@ -2503,6 +2453,51 @@
   "bugcrowd:elementor": {
    "platform": "Bugcrowd",
    "name": "Elementor: Bug Bounty Program",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:kucoin": {
+   "platform": "Bugcrowd",
+   "name": "KuCoin Managed Bug Bounty Program",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:t-mobile": {
+   "platform": "Bugcrowd",
+   "name": "T-Mobile",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:bullish": {
+   "platform": "Bugcrowd",
+   "name": "Bullish.com",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:elements": {
+   "platform": "Bugcrowd",
+   "name": "Elements",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:we-weave": {
+   "platform": "Bugcrowd",
+   "name": "weweave GmbH Marketplace Bug Bounty",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:atlassian": {
+   "platform": "Bugcrowd",
+   "name": "Atlassian",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:octopus-og": {
+   "platform": "Bugcrowd",
+   "name": "Octopus",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:jora": {
+   "platform": "Bugcrowd",
+   "name": "Jora",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:pinterest": {
+   "platform": "Bugcrowd",
+   "name": "Pinterest",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:envision-ehf": {
@@ -2538,11 +2533,6 @@
   "bugcrowd:square": {
    "platform": "Bugcrowd",
    "name": "Square",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:appsvio": {
-   "platform": "Bugcrowd",
-   "name": "Appsvio Marketplace Bug Bounty",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:opus-guard-market": {
@@ -2590,11 +2580,6 @@
    "name": "AppLiger",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:bugcrowd": {
-   "platform": "Bugcrowd",
-   "name": "Bugcrowd",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:requirement-yogi": {
    "platform": "Bugcrowd",
    "name": "Requirement Yogi (Bug bounty)",
@@ -2640,24 +2625,9 @@
    "name": "codeclou GmbH",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:epam-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "EPAM Systems Managed Bug Bounty Program",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:easyagile": {
    "platform": "Bugcrowd",
    "name": "Easy Agile",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:soundcloud": {
-   "platform": "Bugcrowd",
-   "name": "SoundCloud",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:skyscanner": {
-   "platform": "Bugcrowd",
-   "name": "Skyscanner",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:devsamurai": {
@@ -2670,34 +2640,19 @@
    "name": "BrizoIT",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:comcastvdp": {
-   "platform": "Bugcrowd",
-   "name": " Comcast Xfinity Vulnerability Disclosure Program",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:fis": {
    "platform": "Bugcrowd",
    "name": "FIS",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:nord-security-mbb": {
+  "bugcrowd:bugcrowd": {
    "platform": "Bugcrowd",
-   "name": "Nord Security Managed Bug Bounty Engagement",
+   "name": "Bugcrowd",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:tesla": {
+  "bugcrowd:skyscanner": {
    "platform": "Bugcrowd",
-   "name": "Tesla",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:clickhouse": {
-   "platform": "Bugcrowd",
-   "name": "ClickHouse",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:smartchain-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "Electroneum Smart Chain (ETN-SC) \u2014 EVM-Compatible Blockchain",
+   "name": "Skyscanner",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:catapultlabs": {
@@ -2705,9 +2660,29 @@
    "name": "Catapult Labs Bug Bounty",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
+  "bugcrowd:appsvio": {
+   "platform": "Bugcrowd",
+   "name": "Appsvio Marketplace Bug Bounty",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:tesla": {
+   "platform": "Bugcrowd",
+   "name": "Tesla",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
   "bugcrowd:xopero-software-marketplace": {
    "platform": "Bugcrowd",
    "name": "Xopero Software S.A. Marketplace Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:soundcloud": {
+   "platform": "Bugcrowd",
+   "name": "SoundCloud",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:comcastvdp": {
+   "platform": "Bugcrowd",
+   "name": " Comcast Xfinity Vulnerability Disclosure Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:keepersecurity": {
@@ -2715,14 +2690,29 @@
    "name": "Keeper Security Public Bounty Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
+  "bugcrowd:clickhouse": {
+   "platform": "Bugcrowd",
+   "name": "ClickHouse",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:epam-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "EPAM Systems Managed Bug Bounty Program",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:smartchain-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "Electroneum Smart Chain (ETN-SC) \u2014 EVM-Compatible Blockchain",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:nord-security-mbb": {
+   "platform": "Bugcrowd",
+   "name": "Nord Security Managed Bug Bounty Engagement",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
   "bugcrowd:decadisag": {
    "platform": "Bugcrowd",
    "name": "Decadis AG",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:coindesk-mobile-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "CoinDesk Mobile",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:sky-plc-mbb-og1": {
@@ -2748,11 +2738,6 @@
   "bugcrowd:secureflag-mbb-market": {
    "platform": "Bugcrowd",
    "name": "SecureFlag Marketplace Bug Bounty",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:pantheon": {
-   "platform": "Bugcrowd",
-   "name": "Pantheon",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:redmoon": {
@@ -2785,69 +2770,14 @@
    "name": "Resolution",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:cisconetworking": {
-   "platform": "Bugcrowd",
-   "name": "Cisco Networking",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:eazybi": {
-   "platform": "Bugcrowd",
-   "name": "eazyBI",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:seek": {
-   "platform": "Bugcrowd",
-   "name": "SEEK ",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:backblaze": {
-   "platform": "Bugcrowd",
-   "name": "Backblaze",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:arlo": {
-   "platform": "Bugcrowd",
-   "name": "Arlo Cash Rewards",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:majidalfuttaim-loyalty": {
-   "platform": "Bugcrowd",
-   "name": "Majid Al Futtaim Customer Solutions",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:intercom": {
-   "platform": "Bugcrowd",
-   "name": "Intercom",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:entain-glf-mbb-og": {
    "platform": "Bugcrowd",
    "name": "Entain Game Logic Flaws Bug Bounty Program",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
-  "bugcrowd:canva": {
-   "platform": "Bugcrowd",
-   "name": "Canva",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:marketplaceexpert": {
-   "platform": "Bugcrowd",
-   "name": "Marketplace Expert SL",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
   "bugcrowd:deviniti": {
    "platform": "Bugcrowd",
    "name": "Deviniti",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:linktree-mbb-og": {
-   "platform": "Bugcrowd",
-   "name": "Linktree",
-   "first_seen": "2026-12-06T06:24:09.540424+00:00"
-  },
-  "bugcrowd:cloudinary": {
-   "platform": "Bugcrowd",
-   "name": "Cloudinary",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:twentyminuten": {
@@ -2858,6 +2788,71 @@
   "bugcrowd:thousandeyes-og": {
    "platform": "Bugcrowd",
    "name": "Cisco ThousandEyes Vulnerability Hunting aka Bug Bounty ",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:arlo": {
+   "platform": "Bugcrowd",
+   "name": "Arlo Cash Rewards",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:coindesk-mobile-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "CoinDesk Mobile",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:seek": {
+   "platform": "Bugcrowd",
+   "name": "SEEK ",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:intercom": {
+   "platform": "Bugcrowd",
+   "name": "Intercom",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:marketplaceexpert": {
+   "platform": "Bugcrowd",
+   "name": "Marketplace Expert SL",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:majidalfuttaim-loyalty": {
+   "platform": "Bugcrowd",
+   "name": "Majid Al Futtaim Customer Solutions",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:canva": {
+   "platform": "Bugcrowd",
+   "name": "Canva",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:eazybi": {
+   "platform": "Bugcrowd",
+   "name": "eazyBI",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:backblaze": {
+   "platform": "Bugcrowd",
+   "name": "Backblaze",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:cloudinary": {
+   "platform": "Bugcrowd",
+   "name": "Cloudinary",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:cisconetworking": {
+   "platform": "Bugcrowd",
+   "name": "Cisco Networking",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:pantheon": {
+   "platform": "Bugcrowd",
+   "name": "Pantheon",
+   "first_seen": "2026-12-06T06:24:09.540424+00:00"
+  },
+  "bugcrowd:linktree-mbb-og": {
+   "platform": "Bugcrowd",
+   "name": "Linktree",
    "first_seen": "2026-12-06T06:24:09.540424+00:00"
   },
   "bugcrowd:wyze": {
@@ -3101,5 +3096,5 @@
    "first_seen": "2026-10-21T16:48:28.628811+00:00"
   }
  },
- "last_run": "2026-12-10T13:34:07.105956+00:00"
+ "last_run": "2026-12-11T08:58:23.016913+00:00"
 }

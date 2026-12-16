@@ -1,21 +1,13 @@
 [
  {
-  "id": "hackerone:brave",
-  "platform": "HackerOne",
-  "name": "Brave Software",
-  "url": "https://hackerone.com/brave",
+  "id": "bugcrowd:capableforconfluence-market",
+  "platform": "Bugcrowd",
+  "name": "Capable for Confluence Managed Bug Bounty Engagement",
+  "url": "/engagements/capableforconfluence-market",
   "tags": [
-   "mobile",
-   "web",
-   "api",
-   "smart contract",
-   "blockchain",
-   "source code",
-   "infrastructure",
-   "desktop",
-   "ai/ml"
+   "computer software"
   ],
-  "bounty_max": null,
-  "first_seen": "2026-12-15T09:41:22.967776+00:00"
+  "bounty_max": 1500,
+  "first_seen": "2026-12-16T05:40:18.579163+00:00"
  }
 ]

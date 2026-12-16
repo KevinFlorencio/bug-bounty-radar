@@ -1,13 +1,14 @@
 [
  {
-  "id": "bugcrowd:capableforconfluence-market",
-  "platform": "Bugcrowd",
-  "name": "Capable for Confluence Managed Bug Bounty Engagement",
-  "url": "/engagements/capableforconfluence-market",
+  "id": "yeswehack:fdj-united-online-betting-gaming-bug-bounty-program",
+  "platform": "YesWeHack",
+  "name": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
+  "url": "https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program",
   "tags": [
-   "computer software"
+   "ai/ml",
+   "media & entertainment"
   ],
-  "bounty_max": 1500,
-  "first_seen": "2026-12-16T05:40:18.579163+00:00"
+  "bounty_max": 15000,
+  "first_seen": "2026-12-16T16:49:24.213988+00:00"
  }
 ]

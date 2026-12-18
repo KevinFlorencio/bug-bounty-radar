@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "bugcrowd:opera",
+  "platform": "Bugcrowd",
+  "name": "Opera Public Bug Bounty",
+  "url": "/engagements/opera",
+  "tags": [
+   "computer software"
+  ],
+  "bounty_max": 5000,
+  "first_seen": "2026-12-18T12:10:35.324932+00:00"
+ },
+ {
+  "id": "bugcrowd:capableforconfluence-market",
+  "platform": "Bugcrowd",
+  "name": "Capable for Confluence Managed Bug Bounty Engagement",
+  "url": "/engagements/capableforconfluence-market",
+  "tags": [
+   "computer software"
+  ],
+  "bounty_max": 1500,
+  "first_seen": "2026-12-18T12:10:35.324932+00:00"
+ }
+]

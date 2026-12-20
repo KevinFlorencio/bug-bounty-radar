@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "id": "bugcrowd:kucoin",
+  "platform": "Bugcrowd",
+  "name": "KuCoin Managed Bug Bounty Program",
+  "url": "/engagements/kucoin",
+  "tags": [
+   "blockchain",
+   "finance"
+  ],
+  "bounty_max": 15000,
+  "first_seen": "2026-12-20T04:01:46.365436+00:00"
+ },
+ {
+  "id": "bugcrowd:t-mobile",
+  "platform": "Bugcrowd",
+  "name": "T-Mobile",
+  "url": "/engagements/t-mobile",
+  "tags": [
+   "mobile",
+   "telecommunications"
+  ],
+  "bounty_max": 133700,
+  "first_seen": "2026-12-20T04:01:46.365436+00:00"
+ }
+]

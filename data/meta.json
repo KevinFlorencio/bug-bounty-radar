@@ -1,8 +1,8 @@
 {
- "collected_at": "2026-12-22T22:49:24.351002+00:00",
+ "collected_at": "2026-12-23T05:12:02.096137+00:00",
  "programs_total": 606,
  "programs_with_bounty": 396,
- "new_targets": 1,
+ "new_targets": 0,
  "platforms": [
   "Bugcrowd",
   "HackerOne",

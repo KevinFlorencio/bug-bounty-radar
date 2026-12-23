@@ -1,13 +1,1 @@
-[
- {
-  "id": "bugcrowd:skinclub-public",
-  "platform": "Bugcrowd",
-  "name": "Skin.Club Managed Public Bug Bounty Engagement",
-  "url": "/engagements/skinclub-public",
-  "tags": [
-   "games"
-  ],
-  "bounty_max": 3000,
-  "first_seen": "2026-12-22T22:49:24.351002+00:00"
- }
-]
+[]

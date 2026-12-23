@@ -1,7 +1,7 @@
 {
- "collected_at": "2026-12-23T13:17:33.077173+00:00",
- "programs_total": 606,
- "programs_with_bounty": 396,
+ "collected_at": "2026-12-23T22:39:34.514096+00:00",
+ "programs_total": 605,
+ "programs_with_bounty": 395,
  "new_targets": 0,
  "platforms": [
   "Bugcrowd",
@@ -10,7 +10,7 @@
  ],
  "platform_counts": {
   "Bugcrowd": 296,
-  "HackerOne": 264,
+  "HackerOne": 263,
   "YesWeHack": 46
  }
 }

@@ -1,1 +1,11 @@
-[]
+[
+ {
+  "id": "yeswehack:cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+  "platform": "YesWeHack",
+  "name": "Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity",
+  "url": "https://yeswehack.com/programs/cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity",
+  "tags": [],
+  "bounty_max": 2000,
+  "first_seen": "2026-12-30T13:49:19.033499+00:00"
+ }
+]
